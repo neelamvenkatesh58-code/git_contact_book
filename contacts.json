@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "venkatesh",
+    "phone": "7989392853",
+    "email": "neelamvenkatesh58@gmail.com",
+    "address": "gudivada",
+    "notes": "1"
+  },
+  {
+    "id": 2,
+    "name": "neelam",
+    "phone": "8317561888",
+    "email": "venkatesh@gmail.com",
+    "address": "hyd",
+    "notes": "peace"
+  },
+  {
+    "id": 3,
+    "name": "hari",
+    "phone": "124589656",
+    "email": "harihari@gmail.com",
+    "address": "gdv",
+    "notes": "smile"
+  }
+]
